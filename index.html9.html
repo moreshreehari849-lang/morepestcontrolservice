@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MORE PEST CONTROL SERVICES</title>
+<style>
+/* Reset & Base */
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;scroll-behavior:smooth;}
+body{background:#fff;color:#222;}
+a{text-decoration:none;}
+
+/* Header */
+header{
+    background:#0b1f3a;padding:15px 40px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:1000;
+}
+header h1{color:white;font-size:28px;}
+nav a{color:white;margin:0 10px;font-weight:bold;}
+
+/* Hero */
+.hero{
+    height:100vh;
+    background:url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    display:flex;justify-content:center;align-items:center;text-align:center;color:white;position:relative;
+}
+.hero::before{
+    content:'';position:absolute;width:100%;height:100%;background:rgba(0,0,0,0.55);
+}
+.hero-content{position:relative;z-index:2;max-width:700px;}
+.hero h2{font-size:52px;margin-bottom:20px;}
+.hero p{font-size:22px;}
+
+/* Sections */
+section{padding:70px 40px;}
+.section-title{text-align:center;font-size:40px;margin-bottom:40px;color:#0b1f3a;}
+
+/* Accordion Services */
+.accordion-item{margin-bottom:15px;}
+.accordion-button{
+    width:100%;
+    padding:15px;
+    text-align:left;
+    font-size:18px;
+    border:none;
+    background:#0b1f3a;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    transition:0.3s;
+}
+.accordion-button:hover{background:#123456;}
+.accordion-content{
+    max-height:0;
+    overflow:hidden;
+    background:#f8f8f8;
+    padding:0 15px;
+    border-radius:0 0 8px 8px;
+    transition:max-height 0.3s ease;
+}
+.accordion-content p{margin:15px 0;}
+
+/* Badges */
+.badges{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;}
+.badge{background:#e8f5e9;padding:30px;border-radius:15px;text-align:center;font-weight:bold;color:#2e7d32;}
+
+/* Reviews */
+.review-container{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;}
+.review-card{background:white;border-radius:18px;padding:25px;box-shadow:0 5px 18px rgba(0,0,0,0.1);}
+.stars{font-size:24px;margin-bottom:15px;}
+.review-name{font-weight:bold;margin-top:15px;color:#0b1f3a;}
+
+/* Booking & Review Form */
+.booking-form{max-width:700px;margin:auto;background:#f8f8f8;padding:30px;border-radius:15px;}
+.booking-form input,.booking-form textarea,.booking-form select{width:100%;padding:15px;margin:10px 0;border:1px solid #ccc;border-radius:8px;}
+.booking-form button{width:100%;padding:15px;background:#2e7d32;color:white;border:none;border-radius:8px;font-size:18px;cursor:pointer;}
+.booking-form button:hover{background:#1b4f20;}
+
+/* Members List */
+.members-list div{background:#f8f8f8;padding:15px;margin:10px 0;border-radius:10px;box-shadow:0 3px 10px rgba(0,0,0,0.1);}
+
+/* Footer */
+footer{background:#0b1f3a;color:white;text-align:center;padding:30px;}
+
+/* Floating Buttons */
+.whatsapp{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;padding:15px 20px;border-radius:50px;}
+.call-btn{position:fixed;bottom:80px;right:20px;background:#0b1f3a;color:white;padding:15px 20px;border-radius:50px;}
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h1>MORE PEST CONTROL</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#booking">Booking</a>
+        <a href="#annual-members">Members</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h2>Protect Your Home from Harmful Pests</h2>
+        <p>Trusted Pest Control Services for Homes, Offices & Water Tanks</p>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2 class="section-title">About Us</h2>
+    <p style="text-align:center;font-size:20px;">
+        Professional pest control, water tank cleaning, and housekeeping services
+        with safe chemicals and fast service in India. 6-month service warranty for pest control.
+    </p>
+</section>
+
+<!-- Services Accordion -->
+<section id="services">
+    <h2 class="section-title">Our Services</h2>
+    <div class="accordion">
+        <div class="accordion-item">
+            <button class="accordion-button">Termite Control</button>
+            <div class="accordion-content"><p>Complete pre/post-construction termite treatment with drill-fill-seal technology and 6 months warranty.</p></div>
+        </div>
+        <div class="accordion-item">
+            <button class="accordion-button">Cockroach Control</button>
+            <div class="accordion-content"><p>Odourless gel & spray for kitchens, bathrooms, drains. Safe for kids & pets.</p></div>
+        </div>
+        <div class="accordion-item">
+            <button class="accordion-button">Mosquito Control</button>
+            <div class="accordion-content"><p>Indoor & outdoor fogging and sprays to prevent dengue & malaria mosquitoes.</p></div>
+        </div>
+        <div class="accordion-item">
+            <button class="accordion-button">Bed Bug Control</button>
+            <div class="accordion-content"><p>Advanced mattress & bedroom spray treatment for complete removal.</p></div>
+        </div>
+        <div class="accordion-item">
+            <button class="accordion-button">Rat Control</button>
+            <div class="accordion-content"><p>Rodent traps, baits & sealing entry points for long-term protection.</p></div>
+        </div>
+        <div class="accordion-item">
+            <button class="accordion-button">Water Tank Cleaning</button>
+            <div class="accordion-content"><p>6-step mechanized cleaning with disinfection & UV treatment for hygienic water.</p></div>
+        </div>
+        <div class="accordion-item">
+            <button class="accordion-button">Housekeeping</button>
+            <div class="accordion-content"><p>Premium home & office cleaning, dusting, sanitization, floor & glass cleaning.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- Why Choose Us -->
+<section>
+    <h2 class="section-title">Why Choose Us</h2>
+    <div class="badges">
+        <div class="badge">100% Safe Chemicals</div>
+        <div class="badge">Fast Service</div>
+        <div class="badge">Affordable Price</div>
+        <div class="badge">24/7 Support</div>
+    </div>
+</section>
+
+<!-- Reviews -->
+<section id="reviews">
+    <h2 class="section-title">Customer Reviews</h2>
+    <div class="review-container">
+        <div class="review-card"><div class="stars">⭐⭐⭐⭐⭐</div><p>Excellent termite treatment service. My home is completely pest free.</p><div class="review-name">Rahul Patil</div></div>
+        <div class="review-card"><div class="stars">⭐⭐⭐⭐⭐</div><p>Water tank cleaning done perfectly at affordable price. Staff polite & professional.</p><div class="review-name">Sneha More</div></div>
+        <div class="review-card"><div class="stars">⭐⭐⭐⭐⭐</div><p>Cockroach problem solved in one visit. Highly recommended!</p><div class="review-name">Amit Jadhav</div></div>
+    </div>
+</section>
+
+<!-- Submit Review -->
+<section id="submit-review">
+    <h2 class="section-title">Write Your Review</h2>
+    <div class="booking-form">
+        <input id="reviewer" type="text" placeholder="Your Name" required>
+        <select id="rating">
+            <option value="⭐⭐⭐⭐⭐">⭐⭐⭐⭐⭐</option>
+            <option value="⭐⭐⭐⭐">⭐⭐⭐⭐</option>
+            <option value="⭐⭐⭐">⭐⭐⭐</option>
+            <option value="⭐⭐">⭐⭐</option>
+            <option value="⭐">⭐</option>
+        </select>
+        <textarea id="review-text" rows="4" placeholder="Write your review"></textarea>
+        <button onclick="sendReview()">Submit Review</button>
+    </div>
+</section>
+
+<!-- Booking -->
+<section id="booking">
+    <h2 class="section-title">Instant Booking</h2>
+    <div class="booking-form">
+        <input id="name" type="text" placeholder="Full Name" required>
+        <input id="phone" type="tel" placeholder="Contact Number" required>
+        <input id="address" type="text" placeholder="Address" required>
+        <textarea id="details" rows="3" placeholder="Additional Details"></textarea>
+
+        <label for="service">Select Service</label>
+        <select id="service">
+            <option value="Pest Control">Pest Control</option>
+            <option value="Water Tank Cleaning">Water Tank Cleaning</option>
+            <option value="Housekeeping">Housekeeping</option>
+            <option value="Annual Membership">Annual Membership</option>
+        </select>
+
+        <label for="completed">If Annual Membership: How many services completed (out of 4)?</label>
+        <select id="completed">
+            <option value="0/4">0 / 4</option>
+            <option value="1/4">1 / 4</option>
+            <option value="2/4">2 / 4</option>
+            <option value="3/4">3 / 4</option>
+            <option value="4/4">4 / 4</option>
+        </select>
+
+        <button onclick="sendBooking()">Book Now</button>
+    </div>
+</section>
+
+<!-- Annual Membership Members -->
+<section id="annual-members">
+    <h2 class="section-title">Annual Membership - Current Members</h2>
+    <div class="members-list" style="max-width:700px;margin:auto;">
+        <p style="text-align:center;color:gray;">No members yet.</p>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2 class="section-title">Contact Us</h2>
+    <p style="text-align:center;font-size:20px;">
+        📞 9881138739 <br>
+        📧 moreshreehari849@gmail.com
+    </p>
+</section>
+
+<!-- Footer -->
+<footer>
+    © 2026 MORE PEST CONTROL SERVICES | All Rights Reserved
+</footer>
+
+<!-- Floating Buttons -->
+<a href="https://wa.me/919881138739" class="whatsapp">WhatsApp</a>
+<a href="tel:9881138739" class="call-btn">Call Now</a>
+
+<!-- JS -->
+<script>
+// Accordion
+const accordions=document.querySelectorAll(".accordion-button");
+accordions.forEach(btn=>{
+    btn.addEventListener("click",()=>{
+        const content=btn.nextElementSibling;
+        if(content.style.maxHeight){
+            content.style.maxHeight=null;
+        }else{
+            document.querySelectorAll(".accordion-content").forEach(c=>c.style.maxHeight=null);
+            content.style.maxHeight=content.scrollHeight+"px";
+        }
+    });
+});
+
+// Booking
+function sendBooking() {
+    let name=document.getElementById("name").value;
+    let phone=document.getElementById("phone").value;
+    let address=document.getElementById("address").value;
+    let details=document.getElementById("details").value;
+    let service=document.getElementById("service").value;
+    let completed=document.getElementById("completed").value;
+
+    if(!name || !phone || !address){alert("Please fill your name, phone and address."); return;}
+
+    // WhatsApp Message
+    let message="New Booking Request%0A"+
+        "Name: "+name+"%0A"+
+        "Phone: "+phone+"%0A"+
+        "Address: "+address+"%0A"+
+        "Service: "+service+"%0A";
+
+    if(service==="Annual Membership"){
+        message+="Services Completed: "+completed+"%0A";
+    }
+
+    message+="Additional Details: "+details;
+    window.open("https://wa.me/919881138739?text="+message,"_blank");
+
+    // Add to Annual Members list if Annual Membership
+    if(service==="Annual Membership"){
+        const membersDiv = document.querySelector(".members-list");
+        if(membersDiv.querySelector("p")) membersDiv.querySelector("p").remove();
+        const memberCard = document.createElement("div");
+        memberCard.innerHTML = `<strong>${name}</strong><br>
+                                Completed Services: ${completed}<br>
+                                Contact: ${phone}`;
+        membersDiv.appendChild(memberCard);
+    }
+}
+
+// Review
+function sendReview() {
+    let name=document.getElementById("reviewer").value;
+    let rating=document.getElementById("rating").value;
+    let review=document.getElementById("review-text").value;
+
+    if(!name || !review){alert("Please enter your name and review."); return;}
+    let message="New Customer Review%0A"+
+        "Name: "+name+"%0A"+
+        "Rating: "+rating+"%0A"+
+        "Review: "+review;
+    window.open("https://wa.me/919881138739?text="+message,"_blank");
+}
+</script>
+</body>
+</html>
